@@ -199,7 +199,7 @@ runs:
     - name: Sticky perf comment
       if: github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository
       continue-on-error: true
-      uses: marocchino/sticky-pull-request-comment@v3
+      uses: marocchino/sticky-pull-request-comment@v4
       with:
         header: ${{ inputs.comment-header }}
         path: perf-comment.md
